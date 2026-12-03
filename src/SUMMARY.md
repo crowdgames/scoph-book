@@ -5,6 +5,7 @@
 # Tile Rewrite Rule Behavior Trees (TRRBT)
 
 - [What is TRRBT?](./trrbt/intro.md)
+- [How to Use The Editor](./trrbt/editor.md)
 
 # Using Scoph
 
