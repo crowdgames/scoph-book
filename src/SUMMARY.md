@@ -7,6 +7,11 @@
 - [What is TRRBT?](./trrbt/intro.md)
 - [How to Use The Editor](./trrbt/editor.md)
 
+# Your First Game
+
+- [What You Will Make](./ttt/intro.md)
+- [Player Rewrites](./ttt/player.md)
+
 # Using Scoph
 
 [Ways to use Scoph](./scoph-api/ways_to_use.md)
