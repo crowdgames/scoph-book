@@ -14,8 +14,8 @@
 - [Outcome Nodes](./ttt/outcomes.md)
 - [Transform Nodes](./ttt/transforms.md)
 
-# Using Scoph
+# Scoph
 
-[Ways to use Scoph](./scoph-api/ways_to_use.md)
-- [Scoph as a Rust Crate]()
-- [Scoph as a C Library]()
+- [What is Scoph?](./scoph-api/intro.md)
+- [Scoph as a Rust Crate](./scoph-api/rust.md)
+- [Scoph as a C Library](./scoph-api/c.md)

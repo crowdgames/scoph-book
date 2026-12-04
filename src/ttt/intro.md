@@ -7,7 +7,7 @@ respective marks (X or O), where the first player player to create a three cell 
 
 So far you've learned the basic concepts of a behavior tree, control nodes, and rewrite nodes. As you build Tic-Tac-Toe you will learn:
 - `player-choice` nodes
-- Transforms
 - Outcome nodes
+- Transforms
 
 Once you build this game, you'll be able to learn the functionality of other TRRBT nodes and understand the examples. From then on you can start creating your own games with TRRBT!
