@@ -12,7 +12,7 @@ Examples include:
 - [Trogue](https://crowdgames.github.io/trrbt/edengine.html#trogue)
 - Etc.
 
-This section of the book will intends to show how to program with TRRBT with [the editor](https://crowdgames.github.io/trrbt/edengine.html).
+This section of the book intends to show how to program with TRRBT with [the editor](https://crowdgames.github.io/trrbt/edengine.html).
 
 ## Behavior Trees
 

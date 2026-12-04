@@ -11,6 +11,8 @@
 
 - [What You Will Make](./ttt/intro.md)
 - [Player Rewrites](./ttt/player.md)
+- [Outcome Nodes](./ttt/outcomes.md)
+- [Transform Nodes](./ttt/transforms.md)
 
 # Using Scoph
 
